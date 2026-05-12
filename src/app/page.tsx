@@ -2,12 +2,15 @@ import Image from "next/image";
 import { ArrowRight, BadgeCheck, BriefcaseBusiness, Gem, Globe2, Heart, Hotel, Plane, Ship, Sparkles, Users } from "lucide-react";
 
 import { Button } from "@/components/ui/Button";
-import { EnquiryForm } from "@/components/ui/EnquiryForm";
-import { LuxuryCard } from "@/components/ui/LuxuryCard";
+import { AnimatedReveal } from "@/components/ui/AnimatedReveal";
+import { Hero } from "@/components/ui/Hero";
 import { PackageCard } from "@/components/ui/PackageCard";
 import { SectionHeading } from "@/components/ui/SectionHeading";
+import { ServiceCard } from "@/components/ui/ServiceCard";
+import { destinations } from "@/data/destinations";
 import { packages } from "@/data/packages";
-import { travelCategories } from "@/data/site";
+import { services } from "@/data/services";
+import { testimonials } from "@/data/testimonials";
 
 export default function Home() {
   const featuredPackages = packages.filter((item) => item.featured).slice(0, 3);
@@ -25,61 +28,15 @@ export default function Home() {
     { title: "City breaks", description: "Short premium getaways to London, Moscow, Istanbul, Baku and beyond.", icon: Globe2 },
     { title: "Group travel", description: "Coordinated hotels, transport and activities for private or corporate groups.", icon: BriefcaseBusiness },
   ];
-  const dreamboard = [
-    { title: "Island villas", image: "/images/luxury-resort-hero.png", label: "Maldives-style retreats" },
-    { title: "Grand hotels", image: "/images/london.svg", label: "City luxury stays" },
-    { title: "Seasonal escapes", image: "/images/moscow.svg", label: "Eid and holiday breaks" },
-  ];
+  const dreamboard = destinations.slice(0, 3).map((item) => ({
+    title: item.title,
+    image: item.title === "Maldives" ? "/images/luxury-resort-hero.png" : item.image,
+    label: item.mood,
+  }));
 
   return (
     <>
-      <section className="relative min-h-[calc(100svh-88px)] overflow-hidden bg-charcoal text-white">
-        <div
-          className="absolute inset-0 slow-reveal bg-cover bg-center"
-          style={{ backgroundImage: "url('/images/luxury-resort-hero.png')" }}
-        />
-        <div className="absolute inset-0 bg-gradient-to-r from-charcoal via-charcoal/70 to-charcoal/10" />
-        <div className="absolute inset-0 bg-gradient-to-t from-charcoal/72 via-transparent to-charcoal/18" />
-        <div className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-ivory to-transparent" />
-        <div className="luxury-container relative z-10 grid min-h-[calc(100svh-88px)] items-center gap-12 py-24 lg:grid-cols-[0.95fr_0.75fr]">
-          <div className="max-w-3xl fade-up">
-            <p className="mb-5 inline-flex items-center gap-2 border border-gold/50 bg-white/10 px-4 py-2 text-xs font-semibold uppercase tracking-[0.32em] text-gold backdrop-blur">
-              Luxury travel agency in the UAE
-            </p>
-            <h1 className="font-serif text-5xl leading-[0.95] text-white drop-shadow-2xl sm:text-7xl lg:text-8xl">
-              Curated Journeys. Smarter Travel. Timeless Memories.
-            </h1>
-            <p className="mt-7 max-w-2xl text-lg leading-8 text-white/82">
-              Tips & Tricks creates premium holidays, seasonal escapes, flights,
-              visas, cruises, excursions and transportation with boutique concierge care.
-            </p>
-            <div className="mt-9 flex flex-col gap-4 sm:flex-row">
-              <Button href="/packages">Explore Packages</Button>
-              <Button href="/contact" variant="outline">
-                Speak to Concierge
-              </Button>
-            </div>
-          </div>
-          <div className="hidden self-end pb-10 lg:block">
-            <div className="ml-auto w-full max-w-sm border border-white/18 bg-white/10 p-5 shadow-2xl shadow-black/30 backdrop-blur-xl">
-              <p className="text-xs font-semibold uppercase tracking-[0.28em] text-gold">This season</p>
-              <div className="mt-5 space-y-4">
-                {["Eid city escapes", "Private island stays", "Family-friendly hotels"].map((item) => (
-                  <div key={item} className="flex items-center justify-between border-b border-white/15 pb-4 last:border-b-0 last:pb-0">
-                    <span className="font-serif text-2xl">{item}</span>
-                    <ArrowRight className="h-5 w-5 text-gold" />
-                  </div>
-                ))}
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section className="luxury-container relative z-20 -mt-20">
-        <p className="mb-4 text-xs font-semibold uppercase tracking-[0.32em] text-burgundy">Smart Travel Search</p>
-        <EnquiryForm compact />
-      </section>
+      <Hero />
 
       <section className="luxury-container py-24">
         <div className="grid gap-8 lg:grid-cols-[0.72fr_1.28fr] lg:items-end">
@@ -129,15 +86,16 @@ export default function Home() {
             title="Everything your journey needs"
             description="Packages, flights, visa support, cruises, excursions and transportation handled through one refined travel desk."
           />
-          <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-            {travelCategories.map((category) => (
-              <LuxuryCard
-                key={category.title}
-                href={category.href}
-                title={category.title}
-                description={category.description}
-                image={category.image}
-              />
+          <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {services.map((category, index) => (
+              <AnimatedReveal key={category.title} delay={index * 0.04}>
+                <ServiceCard
+                  href={category.href}
+                  title={category.title}
+                  description={category.description}
+                  icon={category.icon}
+                />
+              </AnimatedReveal>
             ))}
           </div>
         </div>
@@ -182,8 +140,24 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="luxury-container py-24">
+        <SectionHeading
+          eyebrow="Client impressions"
+          title="Quietly polished travel planning"
+          description="A premium agency experience should feel composed, detailed and personal from the first enquiry."
+        />
+        <div className="mt-10 grid gap-5 md:grid-cols-3">
+          {testimonials.map((item) => (
+            <div key={item.name} className="border border-taupe bg-white p-7 shadow-sm">
+              <p className="font-serif text-3xl leading-tight text-maroon">&quot;{item.quote}&quot;</p>
+              <p className="mt-6 text-sm font-semibold uppercase tracking-[0.18em] text-burgundy">{item.name}</p>
+              <p className="mt-1 text-sm text-muted-brown">{item.location}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
       <section className="relative overflow-hidden bg-maroon py-24 text-white">
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_80%_20%,rgba(201,168,106,0.22),transparent_30%)]" />
         <div className="luxury-container relative grid gap-10 lg:grid-cols-[1fr_0.8fr] lg:items-center">
           <div>
             <p className="text-xs font-semibold uppercase tracking-[0.32em] text-gold">Luxury concierge</p>

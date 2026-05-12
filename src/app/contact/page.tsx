@@ -2,6 +2,7 @@ import { Mail, MapPin, MessageCircle, Phone } from "lucide-react";
 
 import { PageHero } from "@/components/sections/PageHero";
 import { Button } from "@/components/ui/Button";
+import { EnquiryForm } from "@/components/ui/EnquiryForm";
 
 export const metadata = { title: "Contact" };
 
@@ -34,19 +35,7 @@ export default function ContactPage() {
             <p className="mt-3 text-white/76">Monday to Saturday, 10:00 AM - 7:00 PM UAE time.</p>
           </div>
         </div>
-        <form className="grid gap-4 border border-taupe bg-white p-6 shadow-xl shadow-maroon/10">
-          {["Full name", "Email address", "Phone / WhatsApp", "Travel service required"].map((label) => (
-            <label key={label}>
-              <span className="text-[11px] font-semibold uppercase tracking-[0.24em] text-burgundy">{label}</span>
-              <input className="mt-2 h-13 w-full border border-taupe bg-ivory px-4 text-sm outline-none" />
-            </label>
-          ))}
-          <label>
-            <span className="text-[11px] font-semibold uppercase tracking-[0.24em] text-burgundy">Message</span>
-            <textarea rows={6} className="mt-2 w-full border border-taupe bg-ivory p-4 text-sm outline-none" />
-          </label>
-          <Button type="submit">Send contact form</Button>
-        </form>
+        <EnquiryForm />
       </section>
     </>
   );
