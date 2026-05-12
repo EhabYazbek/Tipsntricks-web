@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" role="img" aria-label="Luxury transportation">
+  <rect width="900" height="700" fill="#D8D0C4"/>
+  <rect y="430" width="900" height="270" fill="#1C1717"/>
+  <path d="M180 390 H720 L665 520 H235 Z" fill="#5C1424"/>
+  <path d="M285 390 L365 280 H560 L640 390 Z" fill="#7A1E32"/>
+  <circle cx="310" cy="525" r="50" fill="#C9A86A"/>
+  <circle cx="615" cy="525" r="50" fill="#C9A86A"/>
+  <path d="M120 610 H780" stroke="#C9A86A" stroke-width="10"/>
+</svg>

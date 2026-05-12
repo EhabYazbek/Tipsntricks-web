@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" role="img" aria-label="Maldives resort">
+  <rect width="900" height="700" fill="#D8D0C4"/>
+  <rect y="330" width="900" height="370" fill="#5C1424"/>
+  <path d="M0 390 C170 340 250 430 430 380 C620 330 700 400 900 350 L900 700 L0 700 Z" fill="#7B6A62"/>
+  <circle cx="690" cy="170" r="86" fill="#C9A86A"/>
+  <path d="M190 430 L350 310 L510 430 Z" fill="#F5F4EE"/>
+  <rect x="235" y="430" width="230" height="110" fill="#F5F4EE"/>
+  <path d="M570 500 C650 450 735 450 810 500" stroke="#C9A86A" stroke-width="9" fill="none"/>
+</svg>

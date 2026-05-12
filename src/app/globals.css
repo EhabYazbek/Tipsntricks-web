@@ -1,26 +1,75 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #f5f4ee;
+  --foreground: #1c1717;
+  --ivory: #f5f4ee;
+  --maroon: #5c1424;
+  --burgundy: #7a1e32;
+  --gold: #c9a86a;
+  --taupe: #d8d0c4;
+  --charcoal: #1c1717;
+  --muted-brown: #7b6a62;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-ivory: var(--ivory);
+  --color-maroon: var(--maroon);
+  --color-burgundy: var(--burgundy);
+  --color-gold: var(--gold);
+  --color-taupe: var(--taupe);
+  --color-charcoal: var(--charcoal);
+  --color-muted-brown: var(--muted-brown);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --font-serif: var(--font-cormorant);
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+  scroll-behavior: smooth;
+}
+
+::selection {
+  background: rgba(201, 168, 106, 0.45);
+  color: var(--charcoal);
+}
+
+.luxury-container {
+  width: min(1180px, calc(100% - 32px));
+  margin-inline: auto;
+}
+
+.fade-up {
+  animation: fade-up 800ms ease both;
+}
+
+.slow-reveal {
+  animation: slow-reveal 1100ms ease both;
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slow-reveal {
+  from {
+    opacity: 0;
+    transform: scale(1.015);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
 }

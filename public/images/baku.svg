@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" role="img" aria-label="Baku premium holiday">
+  <rect width="900" height="700" fill="#F5F4EE"/>
+  <rect y="455" width="900" height="245" fill="#5C1424"/>
+  <circle cx="670" cy="145" r="76" fill="#C9A86A"/>
+  <path d="M230 455 C245 310 315 220 380 130 C440 250 430 350 390 455 Z" fill="#7A1E32"/>
+  <path d="M390 455 C405 300 480 205 545 115 C600 245 585 345 555 455 Z" fill="#1C1717"/>
+  <path d="M550 455 C565 330 625 255 690 180 C735 305 725 380 710 455 Z" fill="#7A1E32"/>
+  <path d="M0 560 C200 510 330 585 530 540 C710 500 790 550 900 525" stroke="#C9A86A" stroke-width="10" fill="none"/>
+</svg>

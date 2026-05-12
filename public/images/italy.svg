@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" role="img" aria-label="Italian coast">
+  <rect width="900" height="700" fill="#D8D0C4"/>
+  <path d="M0 300 C180 260 300 350 480 305 C650 260 740 315 900 275 L900 700 L0 700 Z" fill="#5C1424"/>
+  <path d="M0 475 C220 430 320 520 520 470 C690 430 760 480 900 445 L900 700 L0 700 Z" fill="#7B6A62"/>
+  <rect x="170" y="230" width="110" height="150" fill="#F5F4EE"/>
+  <rect x="315" y="190" width="115" height="190" fill="#C9A86A"/>
+  <rect x="470" y="250" width="135" height="130" fill="#F5F4EE"/>
+  <circle cx="735" cy="145" r="70" fill="#C9A86A"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" role="img" aria-label="Private excursion">
+  <rect width="900" height="700" fill="#F5F4EE"/>
+  <path d="M0 450 C230 330 450 520 900 360 L900 700 L0 700 Z" fill="#7B6A62"/>
+  <circle cx="650" cy="170" r="75" fill="#C9A86A"/>
+  <path d="M260 470 L430 210 L620 470 Z" fill="#5C1424"/>
+  <path d="M390 470 L540 295 L700 470 Z" fill="#7A1E32"/>
+  <path d="M180 535 C310 495 420 515 540 560" fill="none" stroke="#C9A86A" stroke-width="10"/>
+</svg>

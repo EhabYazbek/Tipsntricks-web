@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" role="img" aria-label="Visa passport service">
+  <rect width="900" height="700" fill="#D8D0C4"/>
+  <rect x="250" y="115" width="400" height="470" fill="#5C1424"/>
+  <rect x="305" y="175" width="290" height="350" fill="#F5F4EE"/>
+  <circle cx="450" cy="290" r="70" fill="#C9A86A"/>
+  <path d="M350 410 H550 M350 455 H510" stroke="#7B6A62" stroke-width="18"/>
+  <path d="M610 480 L705 405 L735 445 L635 525 Z" fill="#7A1E32"/>
+</svg>

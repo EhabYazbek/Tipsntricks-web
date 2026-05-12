@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" role="img" aria-label="Luxury cruise ship">
+  <rect width="900" height="700" fill="#F5F4EE"/>
+  <rect y="430" width="900" height="270" fill="#5C1424"/>
+  <path d="M120 390 H720 L650 520 H230 Z" fill="#F5F4EE"/>
+  <rect x="260" y="280" width="330" height="110" fill="#D8D0C4"/>
+  <rect x="340" y="205" width="170" height="75" fill="#7A1E32"/>
+  <path d="M0 545 C170 510 300 590 470 545 C650 500 730 560 900 520 L900 700 L0 700 Z" fill="#7B6A62"/>
+  <circle cx="700" cy="150" r="70" fill="#C9A86A"/>
+</svg>

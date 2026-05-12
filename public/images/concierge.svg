@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" role="img" aria-label="Luxury concierge desk">
+  <rect width="900" height="700" fill="#F5F4EE"/>
+  <rect x="90" y="115" width="720" height="410" fill="#D8D0C4"/>
+  <rect x="155" y="180" width="590" height="280" fill="#5C1424"/>
+  <circle cx="450" cy="290" r="86" fill="#C9A86A"/>
+  <rect x="250" y="500" width="400" height="85" fill="#1C1717"/>
+  <path d="M320 390 C390 345 510 345 580 390" fill="none" stroke="#F5F4EE" stroke-width="12"/>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" role="img" aria-label="Premium flight">
+  <rect width="900" height="700" fill="#F5F4EE"/>
+  <circle cx="690" cy="160" r="78" fill="#C9A86A"/>
+  <path d="M130 365 L760 205 L800 270 L560 420 L665 560 L605 595 L430 475 L250 545 L210 500 L355 410 Z" fill="#5C1424"/>
+  <path d="M0 565 C220 510 320 610 540 560 C700 525 780 565 900 535 L900 700 L0 700 Z" fill="#D8D0C4"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" role="img" aria-label="Istanbul city escape">
+  <rect width="900" height="700" fill="#D8D0C4"/>
+  <rect y="455" width="900" height="245" fill="#5C1424"/>
+  <circle cx="700" cy="155" r="78" fill="#C9A86A"/>
+  <rect x="230" y="350" width="430" height="130" fill="#F5F4EE"/>
+  <path d="M280 350 C330 230 560 230 610 350 Z" fill="#7A1E32"/>
+  <rect x="160" y="265" width="34" height="215" fill="#1C1717"/>
+  <rect x="705" y="245" width="34" height="235" fill="#1C1717"/>
+  <path d="M120 540 C300 495 425 590 610 535 C735 500 805 535 900 515" stroke="#C9A86A" stroke-width="10" fill="none"/>
+</svg>

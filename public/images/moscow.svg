@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" role="img" aria-label="Moscow luxury escape">
+  <rect width="900" height="700" fill="#F5F4EE"/>
+  <rect y="430" width="900" height="270" fill="#5C1424"/>
+  <circle cx="700" cy="145" r="78" fill="#C9A86A"/>
+  <path d="M170 430 L250 250 L330 430 Z" fill="#7A1E32"/>
+  <path d="M380 430 L450 190 L520 430 Z" fill="#5C1424"/>
+  <path d="M560 430 L650 270 L740 430 Z" fill="#7A1E32"/>
+  <rect x="205" y="430" width="500" height="120" fill="#D8D0C4"/>
+  <circle cx="250" cy="245" r="36" fill="#C9A86A"/>
+  <circle cx="450" cy="185" r="42" fill="#C9A86A"/>
+  <circle cx="650" cy="265" r="34" fill="#C9A86A"/>
+</svg>

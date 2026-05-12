@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" role="img" aria-label="London luxury getaway">
+  <rect width="900" height="700" fill="#D8D0C4"/>
+  <rect y="500" width="900" height="200" fill="#5C1424"/>
+  <circle cx="690" cy="155" r="72" fill="#C9A86A"/>
+  <rect x="180" y="240" width="100" height="260" fill="#1C1717"/>
+  <rect x="335" y="175" width="130" height="325" fill="#7A1E32"/>
+  <rect x="530" y="280" width="170" height="220" fill="#F5F4EE"/>
+  <path d="M335 175 H465 L430 115 H370 Z" fill="#C9A86A"/>
+  <path d="M110 560 C280 520 420 590 600 545 C730 515 805 545 900 525" stroke="#C9A86A" stroke-width="10" fill="none"/>
+</svg>

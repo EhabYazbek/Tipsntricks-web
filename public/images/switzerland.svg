@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" role="img" aria-label="Swiss alpine hotel">
+  <rect width="900" height="700" fill="#F5F4EE"/>
+  <path d="M0 455 L230 160 L420 455 Z" fill="#D8D0C4"/>
+  <path d="M260 455 L520 90 L820 455 Z" fill="#7B6A62"/>
+  <path d="M520 90 L610 240 L470 220 Z" fill="#F5F4EE"/>
+  <rect y="455" width="900" height="245" fill="#5C1424"/>
+  <rect x="250" y="405" width="390" height="155" fill="#C9A86A"/>
+  <path d="M210 405 L445 285 L680 405 Z" fill="#7A1E32"/>
+</svg>

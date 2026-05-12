@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" role="img" aria-label="Japan temple garden">
+  <rect width="900" height="700" fill="#F5F4EE"/>
+  <circle cx="680" cy="170" r="95" fill="#C9A86A" opacity=".75"/>
+  <path d="M180 340 H720 L650 280 H250 Z" fill="#7A1E32"/>
+  <path d="M240 360 H660 L610 315 H290 Z" fill="#5C1424"/>
+  <rect x="300" y="360" width="300" height="170" fill="#D8D0C4"/>
+  <rect x="395" y="410" width="110" height="120" fill="#1C1717"/>
+  <path d="M0 560 C170 500 260 620 430 560 C610 500 720 600 900 540 L900 700 L0 700 Z" fill="#7B6A62"/>
+</svg>
