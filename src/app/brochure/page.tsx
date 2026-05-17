@@ -4,7 +4,6 @@ import Link from "next/link";
 import {
   ArrowRight,
   Briefcase,
-  Camera,
   CreditCard,
   Globe2,
   Hotel,
@@ -14,10 +13,8 @@ import {
   MapPin,
   Phone,
   Plane,
-  Plus,
   ShieldCheck,
   Smartphone,
-  Sparkles,
   Stamp,
   Sun,
   Wifi,
@@ -26,7 +23,7 @@ import {
 export const metadata: Metadata = {
   title: "Company Brochure",
   description:
-    "Tips & Tricks Travel — bilingual digital brochure of signature destinations and travel hacks for UAE travellers.",
+    "Tips & Tricks Travel — bilingual digital brochure with signature destinations and travel hacks for UAE travellers.",
 };
 
 const brand = {
@@ -45,7 +42,6 @@ type Spread = {
   eyebrow: { en: string; ar: string };
   title: { en: string; ar: string };
   body: { en: string; ar: string };
-  highlights: { en: string; ar: string }[];
   image: string;
   hashtag: string;
 };
@@ -53,115 +49,69 @@ type Spread = {
 const spreads: Spread[] = [
   {
     number: "01",
-    eyebrow: { en: "Island sanctuaries", ar: "ملاذات الجزر" },
-    title: { en: "Maldives", ar: "جزر المالديف" },
-    body: {
-      en: "Overwater villas, seaplane transfers and quiet sunrise rides. Honeymoons and anniversaries planned around the calm — every detail of the lagoon arranged with care.",
-      ar: "فلل فوق الماء، تنقلات بالطائرة المائية، ولحظات هادئة عند الشروق. نخطط لشهر العسل والذكرى السنوية حول هدوء البحيرة — كل تفصيلة تُرتب بعناية.",
-    },
-    highlights: [
-      { en: "Overwater villas with private decks", ar: "فلل فوق الماء مع تراسات خاصة" },
-      { en: "Seaplane & speedboat transfers", ar: "تنقلات بالطائرة المائية والقوارب السريعة" },
-      { en: "Private dining & spa rituals", ar: "تجارب طعام خاصة وطقوس سبا" },
-    ],
-    image: "/images/brochure/maldives.svg",
-    hashtag: "#MaldivesByTipsAndTricks",
-  },
-  {
-    number: "02",
     eyebrow: { en: "Skyline & desert", ar: "أفق وصحراء" },
     title: { en: "Dubai", ar: "دبي" },
     body: {
-      en: "Home base for our concierge desk. Burj Khalifa suites, desert sundowners, and quiet weekend stays on Palm Jumeirah — planned with local insight.",
-      ar: "موطن مكتبنا للخدمات الراقية. أجنحة برج خليفة، أمسيات صحراوية، وإقامات هادئة في نخلة جميرا — مُخططة بمعرفة محلية.",
+      en: "Home to our concierge desk. Burj Khalifa suites, desert sundowners and quiet weekend stays on Palm Jumeirah.",
+      ar: "مقرّ مكتبنا للخدمات الراقية. أجنحة برج خليفة، أمسيات صحراوية، وإقامات هادئة في نخلة جميرا.",
     },
-    highlights: [
-      { en: "Burj Khalifa & Downtown suites", ar: "أجنحة برج خليفة ووسط المدينة" },
-      { en: "Desert experiences with premium camps", ar: "تجارب صحراوية في مخيمات راقية" },
-      { en: "Palm Jumeirah weekend stays", ar: "إقامات نهاية الأسبوع في نخلة جميرا" },
-    ],
-    image: "/images/brochure/dubai.svg",
+    image: "/images/brochure/photos/dubai.jpg",
     hashtag: "#DubaiByTipsAndTricks",
   },
   {
-    number: "03",
-    eyebrow: { en: "Grand city escape", ar: "هروب إلى المدينة الكبرى" },
-    title: { en: "London", ar: "لندن" },
+    number: "02",
+    eyebrow: { en: "Island sanctuaries", ar: "ملاذات الجزر" },
+    title: { en: "Maldives", ar: "جزر المالديف" },
     body: {
-      en: "Mayfair townhouse hotels, West End theatre and private shopping in Knightsbridge — paired with chauffeurs and tables at the right address.",
-      ar: "فنادق مايفير الراقية، عروض ويست إند المسرحية، وتسوق خاص في نايتسبريدج — مع سائقين خاصين وحجوزات في أرقى العناوين.",
+      en: "Overwater villas, seaplane transfers and sunrise dhonis — honeymoons planned around the calm.",
+      ar: "فلل فوق الماء، تنقلات بالطائرة المائية، ولحظات هادئة عند الشروق — شهر عسل مُخطَّط حول الهدوء.",
     },
-    highlights: [
-      { en: "Mayfair & Knightsbridge hotels", ar: "فنادق مايفير ونايتسبريدج" },
-      { en: "Private shopping & theatre", ar: "تسوق خاص وعروض مسرحية" },
-      { en: "Chauffeur movement city-wide", ar: "خدمة سائقين خاصين في كل المدينة" },
-    ],
-    image: "/images/brochure/london.svg",
-    hashtag: "#LondonByTipsAndTricks",
+    image: "/images/brochure/photos/maldives.jpg",
+    hashtag: "#MaldivesByTipsAndTricks",
+  },
+  {
+    number: "03",
+    eyebrow: { en: "City of light", ar: "مدينة النور" },
+    title: { en: "Paris", ar: "باريس" },
+    body: {
+      en: "Right-bank townhouse hotels, Michelin tables and private museum hours — Paris arranged at your pace.",
+      ar: "فنادق بوتيك على الضفة اليمنى، مطاعم ميشلان، وساعات متاحف خاصة — باريس على إيقاعك.",
+    },
+    image: "/images/brochure/photos/paris.jpg",
+    hashtag: "#ParisByTipsAndTricks",
   },
   {
     number: "04",
     eyebrow: { en: "Bosphorus heritage", ar: "تراث البوسفور" },
     title: { en: "Istanbul", ar: "إسطنبول" },
     body: {
-      en: "Bosphorus-view suites, palace tours led by licensed guides and quiet hammam afternoons. Old and new arranged side by side, at your pace.",
-      ar: "أجنحة بإطلالة على البوسفور، جولات في القصور مع مرشدين معتمدين، وأمسيات هادئة في الحمام التركي. القديم والحديث جنبًا إلى جنب وبإيقاعك.",
+      en: "Bosphorus-view suites, palace tours led by licensed guides and quiet hammam afternoons.",
+      ar: "أجنحة بإطلالة على البوسفور، جولات في القصور مع مرشدين معتمدين، وأمسيات هادئة في الحمام التركي.",
     },
-    highlights: [
-      { en: "Bosphorus-view suites", ar: "أجنحة بإطلالة على البوسفور" },
-      { en: "Licensed guides for palaces", ar: "مرشدون معتمدون لزيارات القصور" },
-      { en: "Private yacht hours on the strait", ar: "ساعات خاصة على يخت في المضيق" },
-    ],
-    image: "/images/brochure/istanbul.svg",
+    image: "/images/brochure/photos/istanbul.jpg",
     hashtag: "#IstanbulByTipsAndTricks",
   },
   {
     number: "05",
-    eyebrow: { en: "Seasonal city", ar: "مدينة بكل المواسم" },
-    title: { en: "Moscow", ar: "موسكو" },
+    eyebrow: { en: "Coast & Renaissance", ar: "ساحل وعصر النهضة" },
+    title: { en: "Italy", ar: "إيطاليا" },
     body: {
-      en: "From Bolshoi evenings to private river dinners, Moscow is curated by season — grand hotels paired with Russian guides and the right car to move between them.",
-      ar: "من أمسيات البولشوي إلى عشاءات النهر الخاصة، نُنسّق موسكو حسب الفصول — فنادق فخمة، مرشدون يتحدثون الروسية، وسيارات راقية للتنقل بينها.",
+      en: "Amalfi villas, Tuscan estates and Rome on a slow plan — paired with private drivers and the right tables.",
+      ar: "فلل أمالفي، عقارات توسكانا، وروما بإيقاع هادئ — مع سائقين خاصين وأرقى المطاعم.",
     },
-    highlights: [
-      { en: "Five-star city hotels", ar: "فنادق خمس نجوم في وسط المدينة" },
-      { en: "Bolshoi & museum access", ar: "حضور البولشوي ودخول المتاحف" },
-      { en: "Russian-speaking private guides", ar: "مرشدون خاصون يتحدثون الروسية" },
-    ],
-    image: "/images/brochure/moscow.svg",
-    hashtag: "#MoscowByTipsAndTricks",
+    image: "/images/brochure/photos/italy.jpg",
+    hashtag: "#ItalyByTipsAndTricks",
   },
   {
     number: "06",
-    eyebrow: { en: "Premium short break", ar: "عطلة قصيرة فاخرة" },
-    title: { en: "Baku", ar: "باكو" },
+    eyebrow: { en: "Tropical retreat", ar: "ملاذ استوائي" },
+    title: { en: "Bali", ar: "بالي" },
     body: {
-      en: "Three-hour flights from the UAE, full luxury on arrival. Old city wandering, Flame Tower views and a calm pace that suits a long weekend.",
-      ar: "ثلاث ساعات طيران من الإمارات، وفخامة كاملة عند الوصول. تجول في المدينة القديمة، إطلالات على أبراج اللهب، وإيقاع هادئ يناسب عطلة نهاية الأسبوع.",
+      en: "Ubud rice-terrace stays, beachfront villas in Seminyak and quiet temple mornings — Bali for two or for the family.",
+      ar: "إقامات وسط مدرّجات الأرز في أوبود، فلل على شاطئ سيمنياك، وصباحات هادئة في المعابد — بالي للزوجين أو للعائلة.",
     },
-    highlights: [
-      { en: "Direct flights from Dubai", ar: "رحلات مباشرة من دبي" },
-      { en: "Old city & Flame Tower views", ar: "المدينة القديمة وإطلالات أبراج اللهب" },
-      { en: "Luxury hotels by the boulevard", ar: "فنادق راقية على الكورنيش" },
-    ],
-    image: "/images/brochure/baku.svg",
-    hashtag: "#BakuByTipsAndTricks",
-  },
-  {
-    number: "07",
-    eyebrow: { en: "Mountain & wine", ar: "جبال وكروم" },
-    title: { en: "Georgia", ar: "جورجيا" },
-    body: {
-      en: "Tbilisi cobblestones, Kakheti wine estates and Kazbegi panoramas. Slow travel through boutique stays, private drivers and weather-aware mountain plans.",
-      ar: "أزقة تبليسي، كروم كاخيتي للنبيذ، ومناظر كازبيغي البانورامية. سفر هادئ عبر فنادق بوتيك، سائقين خاصين، وخطط جبلية تراعي الطقس.",
-    },
-    highlights: [
-      { en: "Boutique stays in Tbilisi", ar: "فنادق بوتيك في تبليسي" },
-      { en: "Kakheti winery visits", ar: "زيارات لكروم كاخيتي" },
-      { en: "Mountain transfers to Kazbegi", ar: "تنقلات جبلية إلى كازبيغي" },
-    ],
-    image: "/images/brochure/georgia.svg",
-    hashtag: "#GeorgiaByTipsAndTricks",
+    image: "/images/brochure/photos/bali.jpg",
+    hashtag: "#BaliByTipsAndTricks",
   },
 ];
 
@@ -176,64 +126,64 @@ const hacks: Hack[] = [
     icon: Luggage,
     title: { en: "Pack a capsule wardrobe", ar: "احزم خزانة كبسولة" },
     body: {
-      en: "Five tops, three bottoms, one jacket — built around two shoes. Lighter cases, faster transfers, fewer decisions on the road.",
-      ar: "خمس قمصان، ثلاثة بناطيل، وجاكيت واحد — حول حذاءين فقط. حقائب أخف، تنقلات أسرع، وقرارات أقل أثناء السفر.",
+      en: "Five tops, three bottoms, one jacket — built around two shoes. Lighter cases, faster transfers.",
+      ar: "خمس قمصان، ثلاثة بناطيل، وجاكيت — حول حذاءين. حقائب أخف وتنقلات أسرع.",
     },
   },
   {
     icon: Plane,
-    title: { en: "Book mornings, fly less tired", ar: "احجز رحلات الصباح" },
+    title: { en: "Book morning flights", ar: "احجز رحلات الصباح" },
     body: {
-      en: "Morning departures from DXB and AUH are statistically more on-time. You also land in daylight — better for first impressions and hotel check-in.",
-      ar: "رحلات الصباح من دبي وأبوظبي أكثر التزامًا بالمواعيد. كما تصل في وضح النهار — أفضل للانطباع الأول وتسجيل الدخول للفندق.",
+      en: "Morning departures from DXB and AUH are more on-time. You also land in daylight — better for check-in.",
+      ar: "رحلات الصباح من دبي وأبوظبي أكثر التزامًا بالمواعيد، وتصل في النهار.",
     },
   },
   {
     icon: ShieldCheck,
     title: { en: "Apply for visas 30+ days ahead", ar: "تقدّم للتأشيرة قبل 30 يومًا" },
     body: {
-      en: "Schengen, UK and USA visa slots fill quickly in peak months. We submit your documents with a checklist so nothing is missed.",
-      ar: "مواعيد تأشيرات شنغن والمملكة المتحدة والولايات المتحدة تمتلئ بسرعة. نقدم مستنداتك مع قائمة تحقق كاملة.",
+      en: "Schengen, UK and USA slots fill quickly in peak months. We submit with a complete checklist.",
+      ar: "مواعيد شنغن والمملكة المتحدة والولايات المتحدة تمتلئ بسرعة. نقدّم الطلب مع قائمة مكتملة.",
     },
   },
   {
     icon: CreditCard,
-    title: { en: "Carry two cards, two currencies", ar: "احمل بطاقتين وعملتين" },
+    title: { en: "Two cards, two currencies", ar: "بطاقتان وعملتان" },
     body: {
-      en: "One credit, one debit — on different networks. Pair with a small cash reserve in local currency for taxis, tips and small markets.",
-      ar: "بطاقة ائتمان وأخرى مدى — من شبكتين مختلفتين. مع احتياطي نقدي بالعملة المحلية لسيارات الأجرة والإكراميات.",
+      en: "One credit, one debit on different networks. Plus a small cash reserve for taxis and tips.",
+      ar: "بطاقة ائتمان وأخرى مدى من شبكتين مختلفتين، مع احتياطي نقدي بسيط.",
     },
   },
   {
     icon: Wifi,
-    title: { en: "Buy an eSIM before take-off", ar: "اشترِ بطاقة eSIM قبل الإقلاع" },
+    title: { en: "eSIM before take-off", ar: "بطاقة eSIM قبل الإقلاع" },
     body: {
-      en: "Activate roaming-free data the moment you land. No SIM swap, no queue at the airport, maps and rideshare ready to go.",
-      ar: "فعّل بيانات بدون رسوم تجوال لحظة وصولك. لا تبديل لشريحة، ولا انتظار في المطار — الخرائط والتطبيقات جاهزة فورًا.",
+      en: "Roaming-free data the moment you land. No SIM swap, no queue — maps ready instantly.",
+      ar: "بيانات بدون تجوال لحظة الوصول. لا تبديل شريحة ولا انتظار.",
     },
   },
   {
     icon: Sun,
-    title: { en: "Reset jet lag with sunlight", ar: "تخلّص من إرهاق السفر بضوء الشمس" },
+    title: { en: "Reset jet lag with sunlight", ar: "اضبط ساعتك بضوء الشمس" },
     body: {
-      en: "Twenty minutes of morning daylight on arrival shifts your body clock faster than any pill. Eat at local meal times from day one.",
-      ar: "عشرون دقيقة من ضوء الصباح عند الوصول تُعيد ضبط ساعتك البيولوجية أسرع من أي دواء. تناول الطعام بمواعيد محلية من اليوم الأول.",
+      en: "Twenty minutes of morning daylight shifts your body clock faster than any pill.",
+      ar: "عشرون دقيقة من ضوء الصباح تعيد ضبط ساعتك البيولوجية أسرع من أي دواء.",
     },
   },
   {
     icon: Smartphone,
-    title: { en: "Save offline maps & docs", ar: "احفظ الخرائط والوثائق دون اتصال" },
+    title: { en: "Save offline maps", ar: "احفظ الخرائط دون اتصال" },
     body: {
-      en: "Download Google Maps offline for each city, plus PDF copies of passport, visa and hotel vouchers in a single folder.",
-      ar: "نزّل خرائط جوجل لكل مدينة، مع نسخ PDF للجواز والتأشيرة وقسائم الفنادق في مجلد واحد.",
+      en: "Download Google Maps for each city, plus PDF copies of passport, visa and vouchers.",
+      ar: "نزّل خرائط جوجل لكل مدينة، مع نسخ PDF للجواز والتأشيرة.",
     },
   },
   {
-    icon: Camera,
+    icon: Stamp,
     title: { en: "Photograph receipts", ar: "صوّر الفواتير" },
     body: {
-      en: "Snap a photo of every receipt and boarding pass. Simpler expense claims, easier returns, and a quiet record of the trip.",
-      ar: "التقط صورة لكل فاتورة وبطاقة صعود. مطالبات مصاريف أسهل، إرجاعات أبسط، وسجل هادئ للرحلة.",
+      en: "A photo of every receipt simplifies expense claims and returns later.",
+      ar: "صورة لكل فاتورة تُسهّل المطالبات والإرجاعات لاحقًا.",
     },
   },
 ];
@@ -246,50 +196,45 @@ const services = [
   { icon: Globe2, en: "Corporate travel", ar: "سفر الشركات" },
 ];
 
-const hashtagStrip = [
-  "#DreamTrip",
-  "#TravelPlanning",
-  "#TipsAndTricksTravel",
-  "#LuxuryJourneys",
-  "#VacationMood",
-];
+function Monogram({ size = 64 }: { size?: number }) {
+  return (
+    <Image
+      src="/images/brochure/monogram.svg"
+      alt="Tips & Tricks Travel"
+      width={size}
+      height={Math.round(size * 1.1)}
+      priority
+    />
+  );
+}
 
-function Wordmark({ size = "lg" }: { size?: "lg" | "md" | "sm" }) {
-  const titleSize =
-    size === "lg" ? "text-4xl md:text-5xl" : size === "md" ? "text-2xl" : "text-xl";
-  const subSize = size === "lg" ? "text-[10px]" : "text-[9px]";
+function Wordmark({ small = false }: { small?: boolean }) {
   return (
     <div className="flex flex-col items-center">
-      <div
-        className="grid h-14 w-14 place-items-center border-2 md:h-16 md:w-16"
-        style={{ borderColor: brand.sage }}
+      <Monogram size={small ? 44 : 72} />
+      <h2
+        className={`mt-3 font-serif font-semibold tracking-[0.22em] ${
+          small ? "text-xl" : "text-3xl md:text-4xl"
+        }`}
+        style={{ color: brand.teal }}
       >
-        <span
-          className="font-serif text-3xl font-semibold md:text-4xl"
-          style={{ color: brand.sage }}
-        >
-          T
-        </span>
+        TIPS <span style={{ color: brand.sage }}>&amp;</span> TRICKS
+      </h2>
+      <div className="mt-1 flex items-center justify-center gap-2">
+        <span className="h-px w-8" style={{ background: brand.gold }} />
+        <svg width="6" height="6" viewBox="0 0 6 6">
+          <polygon points="3,0 4,2 6,3 4,4 3,6 2,4 0,3 2,2" fill={brand.gold} />
+        </svg>
+        <span className="h-px w-8" style={{ background: brand.gold }} />
       </div>
-      <div className="mt-2 text-center">
-        <h2
-          className={`font-serif font-semibold tracking-[0.18em] ${titleSize}`}
-          style={{ color: brand.teal }}
-        >
-          TIPS <span style={{ color: brand.sage }}>&amp;</span> TRICKS
-        </h2>
-        <div className="mt-1.5 flex items-center justify-center gap-2">
-          <span className="h-px w-8" style={{ background: brand.gold }} />
-          <Plus className="h-2.5 w-2.5" style={{ color: brand.gold }} strokeWidth={2.5} />
-          <span className="h-px w-8" style={{ background: brand.gold }} />
-        </div>
-        <p
-          className={`mt-1 font-semibold uppercase tracking-[0.42em] ${subSize}`}
-          style={{ color: brand.teal }}
-        >
-          Travel
-        </p>
-      </div>
+      <p
+        className={`mt-1 font-semibold uppercase tracking-[0.5em] ${
+          small ? "text-[9px]" : "text-[11px]"
+        }`}
+        style={{ color: brand.teal }}
+      >
+        Travel
+      </p>
     </div>
   );
 }
@@ -297,13 +242,13 @@ function Wordmark({ size = "lg" }: { size?: "lg" | "md" | "sm" }) {
 function PassportStamp({ label = "Adventure Awaits" }: { label?: string }) {
   return (
     <div
-      className="relative grid h-20 w-20 place-items-center rounded-full border-2 text-center"
-      style={{ borderColor: brand.sage, color: brand.teal }}
+      className="relative grid h-16 w-16 place-items-center rounded-full border-2"
+      style={{ borderColor: brand.sage }}
     >
-      <div className="flex flex-col items-center px-1">
-        <Plane className="h-4 w-4" style={{ color: brand.teal }} strokeWidth={1.6} />
+      <div className="flex flex-col items-center">
+        <Plane className="h-3.5 w-3.5" style={{ color: brand.teal }} strokeWidth={1.6} />
         <span
-          className="mt-1 text-[7px] font-semibold uppercase tracking-[0.18em]"
+          className="mt-0.5 text-[6px] font-semibold uppercase leading-tight tracking-[0.18em]"
           style={{ color: brand.teal }}
         >
           {label}
@@ -317,308 +262,269 @@ function PassportStamp({ label = "Adventure Awaits" }: { label?: string }) {
   );
 }
 
-function BookSpread({
-  number,
-  spread,
-}: {
-  number: number;
-  spread: Spread;
-}) {
+function SpreadCard({ spread, index }: { spread: Spread; index: number }) {
   return (
-    <div className="relative">
+    <article className="relative">
       <div
-        className="relative grid grid-cols-2 overflow-hidden shadow-[0_30px_60px_-30px_rgba(20,55,52,0.4)]"
-        style={{ background: brand.paper, minHeight: 420 }}
+        className="relative grid grid-cols-2 overflow-hidden shadow-[0_30px_70px_-30px_rgba(20,55,52,0.4)]"
+        style={{ background: brand.paper, minHeight: 520 }}
       >
         {/* spine */}
         <span
           aria-hidden
-          className="pointer-events-none absolute inset-y-2 left-1/2 z-10 w-px -translate-x-1/2"
+          className="pointer-events-none absolute inset-y-3 left-1/2 z-10 w-px -translate-x-1/2"
           style={{ background: "rgba(28,74,71,0.18)" }}
         />
-        {/* Left page — illustration */}
+
+        {/* Left page: photo */}
         <div className="relative">
           <Image
             src={spread.image}
             alt={spread.title.en}
             fill
-            sizes="(min-width: 1024px) 22vw, (min-width: 768px) 35vw, 50vw"
+            sizes="(min-width: 1024px) 25vw, 50vw"
             className="object-cover"
+            priority={index < 2}
           />
-          <div className="absolute left-3 top-3 flex items-center gap-1.5">
+          <div
+            className="absolute inset-0"
+            style={{
+              background:
+                "linear-gradient(180deg, rgba(20,55,52,0.05) 0%, rgba(20,55,52,0.35) 100%)",
+            }}
+          />
+          <div className="absolute left-4 top-4 flex items-center gap-2">
             <span
-              className="grid h-6 w-6 place-items-center border text-[9px] font-semibold"
+              className="grid h-7 w-7 place-items-center border text-[10px] font-semibold text-white"
               style={{
                 borderColor: "rgba(255,255,255,0.7)",
-                color: "white",
-                background: "rgba(28,74,71,0.5)",
+                background: "rgba(20,55,52,0.5)",
               }}
             >
               {spread.number}
             </span>
+            <span className="text-[9px] font-semibold uppercase tracking-[0.3em] text-white/90">
+              {spread.eyebrow.en}
+            </span>
+          </div>
+          <div className="absolute bottom-4 left-4">
+            <Monogram size={28} />
           </div>
         </div>
 
-        {/* Right page — text */}
-        <div className="flex flex-col justify-between gap-3 p-4 md:p-5">
+        {/* Right page: copy */}
+        <div className="flex flex-col justify-between gap-5 p-6 md:p-8">
           <div>
-            <div className="flex items-center gap-2">
-              <span
-                className="text-[8px] font-semibold uppercase tracking-[0.32em]"
-                style={{ color: brand.sage }}
-              >
-                {spread.eyebrow.en}
-              </span>
-              <span className="h-px flex-1" style={{ background: brand.gold }} />
-            </div>
+            <span
+              dir="rtl"
+              className="font-arabic block text-[10px] font-semibold tracking-[0.2em]"
+              style={{ color: brand.sage }}
+            >
+              {spread.eyebrow.ar}
+            </span>
             <h3
-              className="mt-2 font-serif text-xl leading-tight md:text-2xl"
+              className="mt-3 font-serif text-4xl leading-none md:text-5xl"
               style={{ color: brand.teal }}
             >
               {spread.title.en}
             </h3>
             <p
               dir="rtl"
-              className="font-arabic mt-0.5 text-sm leading-snug"
+              className="font-arabic mt-1 text-2xl leading-none"
               style={{ color: brand.sage }}
             >
               {spread.title.ar}
             </p>
+
+            <div className="mt-5 h-px w-12" style={{ background: brand.gold }} />
+
             <p
-              className="mt-2 text-[10px] leading-snug md:text-[11px]"
+              className="mt-4 text-[12px] leading-6"
               style={{ color: brand.ink }}
             >
               {spread.body.en}
             </p>
             <p
               dir="rtl"
-              className="font-arabic mt-1.5 text-[10px] leading-snug md:text-[11px]"
+              className="font-arabic mt-2 text-[12px] leading-6"
               style={{ color: brand.muted }}
             >
               {spread.body.ar}
             </p>
           </div>
 
-          {/* Inset chips with destination */}
-          <div className="grid grid-cols-3 gap-1.5">
-            {spread.highlights.map((h, i) => (
-              <div
-                key={i}
-                className="border p-1.5"
-                style={{ borderColor: brand.sage, background: "white" }}
-              >
-                <Sparkles
-                  className="h-3 w-3"
-                  style={{ color: brand.gold }}
-                  strokeWidth={2}
-                />
-                <p
-                  className="mt-1 text-[8px] leading-tight"
-                  style={{ color: brand.ink }}
-                >
-                  {h.en}
-                </p>
-                <p
-                  dir="rtl"
-                  className="font-arabic mt-0.5 text-[8px] leading-tight"
-                  style={{ color: brand.muted }}
-                >
-                  {h.ar}
-                </p>
-              </div>
-            ))}
+          {/* Two pill-shaped tall insets, like the reference */}
+          <div className="grid grid-cols-2 gap-3">
+            <div
+              className="relative overflow-hidden rounded-t-[80px] rounded-b-md border"
+              style={{ borderColor: brand.sage, aspectRatio: "1 / 1.4" }}
+            >
+              <Image
+                src={spread.image}
+                alt=""
+                fill
+                sizes="20vw"
+                className="object-cover"
+                style={{ objectPosition: "30% 50%" }}
+              />
+            </div>
+            <div
+              className="relative overflow-hidden rounded-t-[80px] rounded-b-md border"
+              style={{ borderColor: brand.sage, aspectRatio: "1 / 1.4" }}
+            >
+              <Image
+                src={spread.image}
+                alt=""
+                fill
+                sizes="20vw"
+                className="object-cover"
+                style={{ objectPosition: "70% 60%" }}
+              />
+            </div>
           </div>
 
           <div
-            className="flex items-center justify-between border-t pt-1.5"
+            className="flex items-center justify-between border-t pt-3"
             style={{ borderColor: "rgba(28,74,71,0.18)" }}
           >
             <span
-              className="text-[8px] font-semibold uppercase tracking-[0.24em]"
+              className="text-[9px] font-semibold uppercase tracking-[0.28em]"
               style={{ color: brand.teal }}
             >
               {spread.hashtag}
             </span>
-            <Plane className="h-3 w-3" style={{ color: brand.gold }} strokeWidth={1.6} />
+            <span
+              className="text-[9px] font-semibold uppercase tracking-[0.28em]"
+              style={{ color: brand.muted }}
+            >
+              {Number(spread.number) * 2}–{Number(spread.number) * 2 + 1}
+            </span>
           </div>
         </div>
       </div>
-      <p
-        className="mt-2 text-center text-[9px] font-semibold uppercase tracking-[0.32em]"
-        style={{ color: brand.muted }}
-      >
-        Pages {number * 2}–{number * 2 + 1}
-      </p>
-    </div>
+    </article>
   );
 }
 
-function HacksSpread() {
+function HacksCard() {
   return (
-    <div className="relative">
+    <article className="relative">
       <div
-        className="relative grid grid-cols-2 overflow-hidden shadow-[0_30px_60px_-30px_rgba(20,55,52,0.4)]"
-        style={{ background: brand.paper, minHeight: 420 }}
+        className="relative grid grid-cols-2 overflow-hidden shadow-[0_30px_70px_-30px_rgba(20,55,52,0.4)]"
+        style={{ background: brand.paper, minHeight: 520 }}
       >
         <span
           aria-hidden
-          className="pointer-events-none absolute inset-y-2 left-1/2 z-10 w-px -translate-x-1/2"
+          className="pointer-events-none absolute inset-y-3 left-1/2 z-10 w-px -translate-x-1/2"
           style={{ background: "rgba(28,74,71,0.18)" }}
         />
-        {/* Left page — illustration */}
-        <div className="relative">
-          <Image
-            src="/images/brochure/hacks.svg"
-            alt="Travel hacks"
-            fill
-            sizes="(min-width: 1024px) 22vw, 50vw"
-            className="object-cover"
-          />
-          <div className="absolute left-3 top-3 flex items-center gap-1.5">
-            <span
-              className="grid h-6 w-6 place-items-center border text-[9px] font-semibold"
-              style={{
-                borderColor: "rgba(255,255,255,0.7)",
-                color: "white",
-                background: "rgba(28,74,71,0.5)",
-              }}
-            >
-              08
-            </span>
+
+        {/* Left page: stylised title side */}
+        <div
+          className="relative flex flex-col items-center justify-center gap-6 p-8"
+          style={{ background: brand.teal, color: "white" }}
+        >
+          <span className="text-[10px] font-semibold uppercase tracking-[0.4em]" style={{ color: brand.sage }}>
+            The Tricks
+          </span>
+          <Monogram size={56} />
+          <h3 className="text-center font-serif text-3xl leading-tight md:text-4xl">
+            Travel hacks from the desk.
+          </h3>
+          <p
+            dir="rtl"
+            className="font-arabic text-center text-base leading-snug"
+            style={{ color: brand.sage }}
+          >
+            نصائح وحيل السفر من مكتبنا.
+          </p>
+          <div className="flex items-center gap-3">
+            <span className="h-px w-10" style={{ background: brand.gold }} />
+            <Plane className="h-3.5 w-3.5" style={{ color: brand.gold }} strokeWidth={1.4} />
+            <span className="h-px w-10" style={{ background: brand.gold }} />
           </div>
-          <div className="absolute bottom-3 left-3 right-3">
-            <p
-              className="text-[10px] font-semibold uppercase tracking-[0.32em] text-white/90"
-            >
-              The Tricks
-            </p>
-            <p
-              className="font-serif text-2xl leading-tight text-white"
-            >
-              Travel hacks from the desk.
-            </p>
-            <p
-              dir="rtl"
-              className="font-arabic mt-1 text-sm leading-snug text-white/85"
-            >
-              نصائح وحيل من مكتب السفر.
-            </p>
-          </div>
+          <PassportStamp label="Smart Traveller" />
         </div>
 
-        {/* Right page — hacks list */}
-        <div className="flex flex-col justify-between gap-2 p-4 md:p-5">
-          <div>
-            <div className="flex items-center gap-2">
-              <span
-                className="text-[8px] font-semibold uppercase tracking-[0.32em]"
-                style={{ color: brand.sage }}
-              >
-                Tips &amp; Tricks · حيل السفر
-              </span>
-              <span className="h-px flex-1" style={{ background: brand.gold }} />
-            </div>
-            <h3
-              className="mt-2 font-serif text-xl leading-tight"
-              style={{ color: brand.teal }}
+        {/* Right page: hack list */}
+        <div className="grid grid-cols-2 gap-3 p-6 md:p-7">
+          {hacks.map((h, i) => (
+            <div
+              key={i}
+              className="border bg-white p-3"
+              style={{ borderColor: brand.sage }}
             >
-              The smart traveller&apos;s checklist.
-            </h3>
-            <p
-              dir="rtl"
-              className="font-arabic mt-0.5 text-sm leading-snug"
-              style={{ color: brand.sage }}
-            >
-              قائمة المسافر الذكي.
-            </p>
-          </div>
-
-          <div className="grid grid-cols-2 gap-1.5">
-            {hacks.map((h, i) => (
-              <div
-                key={i}
-                className="border p-2"
-                style={{ borderColor: brand.sage, background: "white" }}
-              >
-                <div className="flex items-center gap-1.5">
-                  <h.icon
-                    className="h-3.5 w-3.5"
-                    style={{ color: brand.teal }}
-                    strokeWidth={1.6}
-                  />
-                  <p
-                    className="text-[9px] font-semibold uppercase tracking-[0.16em]"
-                    style={{ color: brand.teal }}
-                  >
-                    {h.title.en}
-                  </p>
-                </div>
+              <div className="flex items-center gap-2">
+                <h.icon
+                  className="h-4 w-4"
+                  style={{ color: brand.teal }}
+                  strokeWidth={1.5}
+                />
                 <p
-                  dir="rtl"
-                  className="font-arabic mt-0.5 text-[9px] font-semibold"
-                  style={{ color: brand.sage }}
+                  className="text-[10px] font-semibold uppercase tracking-[0.16em]"
+                  style={{ color: brand.teal }}
                 >
-                  {h.title.ar}
-                </p>
-                <p
-                  className="mt-1 text-[8px] leading-snug"
-                  style={{ color: brand.ink }}
-                >
-                  {h.body.en}
-                </p>
-                <p
-                  dir="rtl"
-                  className="font-arabic mt-1 text-[8px] leading-snug"
-                  style={{ color: brand.muted }}
-                >
-                  {h.body.ar}
+                  {h.title.en}
                 </p>
               </div>
-            ))}
-          </div>
+              <p
+                dir="rtl"
+                className="font-arabic mt-1 text-[10px] font-semibold"
+                style={{ color: brand.sage }}
+              >
+                {h.title.ar}
+              </p>
+              <p
+                className="mt-1.5 text-[9.5px] leading-snug"
+                style={{ color: brand.ink }}
+              >
+                {h.body.en}
+              </p>
+              <p
+                dir="rtl"
+                className="font-arabic mt-1 text-[9.5px] leading-snug"
+                style={{ color: brand.muted }}
+              >
+                {h.body.ar}
+              </p>
+            </div>
+          ))}
         </div>
       </div>
-      <p
-        className="mt-2 text-center text-[9px] font-semibold uppercase tracking-[0.32em]"
-        style={{ color: brand.muted }}
-      >
-        Pages 16–17 · Travel Hacks
-      </p>
-    </div>
+    </article>
   );
 }
 
 function CoverBook() {
   return (
-    <div className="relative mx-auto" style={{ maxWidth: 360 }}>
-      {/* book shadow */}
+    <div className="relative mx-auto" style={{ maxWidth: 380 }}>
       <div
         aria-hidden
         className="absolute -inset-3 -z-10 rounded-sm blur-2xl"
-        style={{ background: "rgba(20,55,52,0.25)" }}
+        style={{ background: "rgba(20,55,52,0.3)" }}
       />
       <div
-        className="relative overflow-hidden border shadow-[0_40px_80px_-30px_rgba(20,55,52,0.55)]"
+        className="relative overflow-hidden border shadow-[0_50px_90px_-30px_rgba(20,55,52,0.55)]"
         style={{ background: brand.paper, borderColor: brand.sage }}
       >
         <div className="relative aspect-[3/4]">
           <Image
-            src="/images/brochure/cover.svg"
+            src="/images/brochure/photos/dubai.jpg"
             alt="Tips & Tricks Travel cover"
             fill
             priority
-            sizes="(min-width: 768px) 360px, 70vw"
+            sizes="(min-width: 768px) 380px, 80vw"
             className="object-cover"
+            style={{ objectPosition: "50% 60%" }}
           />
           <div
             className="absolute inset-0"
             style={{
               background:
-                "linear-gradient(180deg, rgba(247,242,228,0.85) 0%, rgba(247,242,228,0.15) 35%, rgba(20,55,52,0.55) 100%)",
+                "linear-gradient(180deg, rgba(247,242,228,0.92) 0%, rgba(247,242,228,0.25) 38%, rgba(20,55,52,0.45) 100%)",
             }}
           />
-          {/* top stamps */}
-          <div className="absolute left-4 right-4 top-4 flex items-start justify-between">
+          <div className="absolute left-5 right-5 top-5 flex items-start justify-between">
             <span
               className="text-[8px] font-semibold uppercase tracking-[0.32em]"
               style={{ color: brand.teal }}
@@ -628,11 +534,10 @@ function CoverBook() {
             <Stamp className="h-4 w-4" style={{ color: brand.teal }} />
           </div>
 
-          {/* center wordmark + title */}
           <div className="absolute inset-x-0 top-1/2 -translate-y-1/2 px-6 text-center">
-            <Wordmark size="md" />
+            <Wordmark />
             <h1
-              className="mt-6 font-serif text-2xl leading-tight"
+              className="mt-6 font-serif text-2xl leading-tight md:text-3xl"
               style={{ color: brand.teal }}
             >
               Dream It.
@@ -641,23 +546,20 @@ function CoverBook() {
             </h1>
             <p
               dir="rtl"
-              className="font-arabic mt-2 text-base leading-snug"
+              className="font-arabic mt-2 text-lg leading-snug"
               style={{ color: brand.teal }}
             >
               احلم بها. نخطّط لها. عشها.
             </p>
           </div>
 
-          {/* bottom edition */}
-          <div className="absolute inset-x-0 bottom-4 px-6 text-center">
-            <p
-              className="text-[9px] font-semibold uppercase tracking-[0.32em] text-white/90"
-            >
+          <div className="absolute inset-x-0 bottom-5 px-6 text-center">
+            <p className="text-[9px] font-semibold uppercase tracking-[0.32em] text-white/95">
               Edition 01 · 2026 · UAE
             </p>
             <p
               dir="rtl"
-              className="font-arabic mt-1 text-[10px] text-white/80"
+              className="font-arabic mt-1 text-[10px] text-white/85"
             >
               الإصدار الأول · ٢٠٢٦ · الإمارات
             </p>
@@ -693,63 +595,55 @@ export default function BrochurePage() {
           >
             نظرة هادئة على كيفية تخطيطنا للرحلات الفاخرة.
           </p>
-          <p
-            className="mt-4 text-sm leading-7"
-            style={{ color: brand.muted }}
-          >
-            Browse the brochure spread-by-spread — destinations, travel hacks
-            and the easiest way to start a conversation about your next journey.
-          </p>
         </div>
 
-        {/* Cover — single book centered, like reference */}
+        {/* Cover */}
         <div className="mt-14">
           <CoverBook />
         </div>
 
-        {/* Spread grid — 2-up like the reference mockup */}
-        <div className="mt-16">
-          <div className="mb-6 flex items-center justify-between">
-            <div>
-              <p
-                className="text-[10px] font-semibold uppercase tracking-[0.4em]"
-                style={{ color: brand.sage }}
-              >
-                Inside this edition · داخل هذا الإصدار
-              </p>
-              <h2
-                className="mt-1 font-serif text-3xl leading-tight"
-                style={{ color: brand.teal }}
-              >
-                Seven destinations &amp; eight travel hacks.
-              </h2>
-            </div>
-            <div className="hidden items-center gap-3 md:flex">
-              <span className="h-px w-12" style={{ background: brand.gold }} />
-              <Languages className="h-4 w-4" style={{ color: brand.teal }} />
-              <span
-                className="text-[10px] font-semibold uppercase tracking-[0.3em]"
-                style={{ color: brand.teal }}
-              >
-                EN · AR
-              </span>
-            </div>
+        {/* Inside section header */}
+        <div className="mt-16 mb-8 flex items-end justify-between gap-6">
+          <div>
+            <p
+              className="text-[10px] font-semibold uppercase tracking-[0.4em]"
+              style={{ color: brand.sage }}
+            >
+              Inside this edition · داخل هذا الإصدار
+            </p>
+            <h2
+              className="mt-2 font-serif text-3xl leading-tight"
+              style={{ color: brand.teal }}
+            >
+              Six destinations &amp; eight travel hacks.
+            </h2>
           </div>
+          <div className="hidden items-center gap-3 md:flex">
+            <span className="h-px w-12" style={{ background: brand.gold }} />
+            <Languages className="h-4 w-4" style={{ color: brand.teal }} />
+            <span
+              className="text-[10px] font-semibold uppercase tracking-[0.3em]"
+              style={{ color: brand.teal }}
+            >
+              EN · AR
+            </span>
+          </div>
+        </div>
 
-          <div className="grid gap-8 md:grid-cols-2">
-            {spreads.map((spread, i) => (
-              <BookSpread key={spread.number} number={i + 1} spread={spread} />
-            ))}
-            <div className="md:col-span-2">
-              <HacksSpread />
-            </div>
+        {/* 2-up book-spread grid */}
+        <div className="grid gap-10 md:grid-cols-2">
+          {spreads.map((spread, i) => (
+            <SpreadCard key={spread.number} spread={spread} index={i} />
+          ))}
+          <div className="md:col-span-2">
+            <HacksCard />
           </div>
         </div>
 
         {/* Services strip */}
         <div className="mt-16">
           <div
-            className="border p-6 md:p-8"
+            className="border p-7 md:p-8"
             style={{ borderColor: brand.sage, background: brand.paper }}
           >
             <div className="text-center">
@@ -868,30 +762,12 @@ export default function BrochurePage() {
             >
               «رحلات مُصمَّمة. ذكريات تُصنع.»
             </p>
-            <div className="flex items-center gap-3">
-              <span className="h-px w-10" style={{ background: brand.gold }} />
-              <Plane className="h-4 w-4" style={{ color: brand.gold }} strokeWidth={1.4} />
-              <span className="h-px w-10" style={{ background: brand.gold }} />
-            </div>
-            <Wordmark size="sm" />
+            <Wordmark small />
           </div>
         </div>
 
-        {/* hashtag strip */}
-        <div className="mt-10 flex flex-wrap items-center justify-center gap-x-6 gap-y-2">
-          {hashtagStrip.map((h) => (
-            <span
-              key={h}
-              className="text-[10px] font-semibold uppercase tracking-[0.28em]"
-              style={{ color: brand.muted }}
-            >
-              {h}
-            </span>
-          ))}
-        </div>
-
         <p
-          className="mt-6 text-center text-[11px] font-semibold uppercase tracking-[0.32em]"
+          className="mt-10 text-center text-[11px] font-semibold uppercase tracking-[0.32em]"
           style={{ color: brand.muted }}
         >
           Tips &amp; Tricks Travel · Luxury journeys, planned from the UAE
