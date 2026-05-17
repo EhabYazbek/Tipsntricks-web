@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Baku Flame Towers">
+  <defs>
+    <linearGradient id="bkuSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f7e6c4"/>
+      <stop offset="0.5" stop-color="#f0ead9"/>
+      <stop offset="1" stop-color="#9bb5b0"/>
+    </linearGradient>
+    <linearGradient id="bkuFlame" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c9a86a"/>
+      <stop offset="1" stop-color="#1c4a47"/>
+    </linearGradient>
+    <radialGradient id="bkuSun" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#f7f2e4"/>
+      <stop offset="1" stop-color="#c9a86a"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bkuSky)"/>
+  <circle cx="160" cy="220" r="70" fill="url(#bkuSun)" opacity="0.85"/>
+  <!-- Caspian sea -->
+  <rect y="780" width="800" height="220" fill="#1c4a47"/>
+  <g stroke="#f7f2e4" stroke-width="1" fill="none" opacity="0.4">
+    <path d="M40 830 C200 820 360 840 540 825 C660 818 720 830 770 826"/>
+    <path d="M40 880 C200 870 360 890 540 875 C660 868 720 880 770 876"/>
+    <path d="M40 930 C200 920 360 940 540 925 C660 918 720 930 770 926"/>
+  </g>
+  <!-- distant city -->
+  <g fill="#1c4a47" opacity="0.3">
+    <rect x="0" y="700" width="180" height="80"/>
+    <rect x="180" y="680" width="40" height="100"/>
+    <rect x="620" y="700" width="60" height="80"/>
+    <rect x="680" y="690" width="120" height="90"/>
+  </g>
+  <!-- Three Flame Towers -->
+  <g>
+    <!-- left flame -->
+    <path d="M260 780 Q230 600 280 380 Q300 280 320 380 Q360 600 340 780 Z" fill="url(#bkuFlame)"/>
+    <!-- center flame (tallest) -->
+    <path d="M380 780 Q350 540 400 280 Q420 200 440 280 Q490 540 460 780 Z" fill="url(#bkuFlame)"/>
+    <!-- right flame -->
+    <path d="M500 780 Q470 620 520 420 Q540 320 560 420 Q610 620 580 780 Z" fill="url(#bkuFlame)"/>
+  </g>
+  <!-- window patterns on towers -->
+  <g fill="#f0ead9" opacity="0.4">
+    <!-- left -->
+    <g><rect x="285" y="420" width="40" height="2"/><rect x="280" y="460" width="50" height="2"/><rect x="278" y="500" width="55" height="2"/><rect x="276" y="540" width="58" height="2"/><rect x="274" y="580" width="60" height="2"/><rect x="272" y="620" width="62" height="2"/><rect x="270" y="660" width="64" height="2"/><rect x="268" y="700" width="66" height="2"/></g>
+    <!-- center -->
+    <g><rect x="405" y="320" width="40" height="2"/><rect x="400" y="360" width="50" height="2"/><rect x="397" y="400" width="56" height="2"/><rect x="394" y="440" width="62" height="2"/><rect x="391" y="480" width="68" height="2"/><rect x="388" y="520" width="74" height="2"/><rect x="385" y="560" width="80" height="2"/><rect x="382" y="600" width="86" height="2"/><rect x="379" y="640" width="92" height="2"/><rect x="376" y="680" width="98" height="2"/><rect x="373" y="720" width="104" height="2"/></g>
+    <!-- right -->
+    <g><rect x="525" y="460" width="40" height="2"/><rect x="520" y="500" width="50" height="2"/><rect x="517" y="540" width="56" height="2"/><rect x="514" y="580" width="62" height="2"/><rect x="511" y="620" width="68" height="2"/><rect x="508" y="660" width="74" height="2"/><rect x="505" y="700" width="80" height="2"/></g>
+  </g>
+  <!-- Tip glow -->
+  <g fill="#c9a86a" opacity="0.8">
+    <circle cx="305" cy="380" r="6"/>
+    <circle cx="425" cy="280" r="8"/>
+    <circle cx="545" cy="420" r="6"/>
+  </g>
+  <!-- promenade lamp -->
+  <g transform="translate(120,780)" fill="#143734">
+    <rect x="-2" y="-60" width="4" height="60"/>
+    <circle cx="0" cy="-65" r="6" fill="#c9a86a"/>
+  </g>
+  <g transform="translate(700,780)" fill="#143734">
+    <rect x="-2" y="-60" width="4" height="60"/>
+    <circle cx="0" cy="-65" r="6" fill="#c9a86a"/>
+  </g>
+</svg>

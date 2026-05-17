@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1100" role="img" aria-label="Tips and Tricks Travel cover">
+  <defs>
+    <linearGradient id="cvSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f7e6c4"/>
+      <stop offset="0.45" stop-color="#f0ead9"/>
+      <stop offset="1" stop-color="#9bb5b0"/>
+    </linearGradient>
+    <radialGradient id="cvSun" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#f7f2e4"/>
+      <stop offset="1" stop-color="#c9a86a"/>
+    </radialGradient>
+    <linearGradient id="cvSea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9bb5b0"/>
+      <stop offset="1" stop-color="#1c4a47"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1100" fill="url(#cvSky)"/>
+  <circle cx="560" cy="320" r="120" fill="url(#cvSun)" opacity="0.85"/>
+  <!-- world map dots -->
+  <g fill="#1c4a47" opacity="0.18">
+    <circle cx="60" cy="200" r="2"/><circle cx="80" cy="210" r="2"/><circle cx="100" cy="220" r="2"/><circle cx="120" cy="240" r="2"/><circle cx="140" cy="260" r="2"/><circle cx="160" cy="270" r="2"/><circle cx="180" cy="280" r="2"/><circle cx="200" cy="300" r="2"/><circle cx="220" cy="320" r="2"/><circle cx="240" cy="350" r="2"/>
+    <circle cx="380" cy="190" r="2"/><circle cx="400" cy="200" r="2"/><circle cx="420" cy="210" r="2"/><circle cx="440" cy="220" r="2"/><circle cx="460" cy="240" r="2"/>
+    <circle cx="640" cy="200" r="2"/><circle cx="660" cy="210" r="2"/><circle cx="680" cy="220" r="2"/><circle cx="700" cy="240" r="2"/><circle cx="720" cy="260" r="2"/>
+  </g>
+  <!-- flight arcs -->
+  <g stroke="#c9a86a" stroke-width="1.5" stroke-dasharray="4 4" fill="none" opacity="0.7">
+    <path d="M120 300 Q400 100 700 300"/>
+    <path d="M180 380 Q450 220 720 380"/>
+  </g>
+  <!-- plane icon along arc -->
+  <g fill="#1c4a47" transform="translate(520,170) rotate(35)">
+    <path d="M0 0 L20 -2 L24 -8 L28 -2 L40 -2 L42 0 L40 2 L28 2 L24 8 L20 2 Z"/>
+  </g>
+  <!-- distant city silhouette -->
+  <g fill="#1c4a47" opacity="0.45">
+    <rect x="0" y="700" width="60" height="80"/>
+    <rect x="60" y="680" width="40" height="100"/>
+    <rect x="100" y="700" width="60" height="80"/>
+    <rect x="160" y="660" width="20" height="120"/>
+    <rect x="180" y="690" width="40" height="90"/>
+    <rect x="220" y="720" width="60" height="60"/>
+  </g>
+  <!-- mountain right -->
+  <path d="M520 780 L640 580 L760 700 L800 660 L800 780 Z" fill="#1c4a47" opacity="0.45"/>
+  <path d="M620 600 L640 580 L660 600 L650 610 L635 605 Z" fill="#f7f2e4" opacity="0.7"/>
+  <!-- sea band -->
+  <rect y="780" width="800" height="320" fill="url(#cvSea)"/>
+  <!-- ripples -->
+  <g stroke="#f7f2e4" stroke-width="1" fill="none" opacity="0.4">
+    <path d="M40 830 C200 820 360 840 540 825 C660 818 720 830 770 826"/>
+    <path d="M40 880 C200 870 360 890 540 875 C660 868 720 880 770 876"/>
+    <path d="M40 930 C200 920 360 940 540 925 C660 918 720 930 770 926"/>
+    <path d="M40 980 C200 970 360 990 540 975 C660 968 720 980 770 976"/>
+    <path d="M40 1030 C200 1020 360 1040 540 1025 C660 1018 720 1030 770 1026"/>
+  </g>
+  <!-- yacht silhouette -->
+  <g transform="translate(380,810)" fill="#143734">
+    <path d="M-40 0 L40 0 L30 12 L-30 12 Z"/>
+    <rect x="-4" y="-50" width="3" height="50"/>
+    <path d="M-1 -50 L20 -8 L-1 -8 Z" fill="#f7f2e4"/>
+    <path d="M-1 -50 L-20 -8 L-1 -8 Z" fill="#dfe8e3"/>
+  </g>
+  <!-- palm corner left -->
+  <g transform="translate(80,820)" fill="#143734">
+    <rect x="-4" y="-100" width="8" height="100"/>
+    <path d="M0 -100 C-40 -130 -75 -120 -90 -100 C-60 -110 -25 -106 0 -98 Z"/>
+    <path d="M0 -100 C40 -130 75 -120 90 -100 C60 -110 25 -106 0 -98 Z"/>
+    <path d="M0 -100 C-20 -150 0 -170 22 -160 C5 -140 -2 -120 0 -98 Z"/>
+    <path d="M0 -100 C20 -150 -5 -175 -22 -160 C0 -140 8 -120 0 -98 Z"/>
+  </g>
+</svg>

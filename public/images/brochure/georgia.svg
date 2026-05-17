@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Georgia Kazbegi mountain and church">
+  <defs>
+    <linearGradient id="geoSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f0ead9"/>
+      <stop offset="1" stop-color="#9bb5b0"/>
+    </linearGradient>
+    <linearGradient id="geoMtn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9bb5b0"/>
+      <stop offset="1" stop-color="#1c4a47"/>
+    </linearGradient>
+    <linearGradient id="geoMtnFar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dfe8e3"/>
+      <stop offset="1" stop-color="#9bb5b0"/>
+    </linearGradient>
+    <radialGradient id="geoSun" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#f7f2e4"/>
+      <stop offset="1" stop-color="#c9a86a"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#geoSky)"/>
+  <circle cx="640" cy="180" r="60" fill="url(#geoSun)" opacity="0.7"/>
+  <!-- far mountain ridge -->
+  <path d="M0 580 L120 460 L240 540 L360 420 L500 520 L640 400 L800 500 L800 700 L0 700 Z" fill="url(#geoMtnFar)"/>
+  <!-- snow caps far -->
+  <path d="M340 450 L360 420 L380 450 L370 460 L355 455 Z" fill="#f7f2e4"/>
+  <path d="M620 430 L640 400 L660 430 L650 440 L635 435 Z" fill="#f7f2e4"/>
+  <!-- Kazbegi main mountain -->
+  <path d="M120 780 L260 480 L320 380 L380 280 L460 380 L520 480 L660 780 Z" fill="url(#geoMtn)"/>
+  <!-- snow on Kazbegi -->
+  <path d="M260 480 L320 380 L380 280 L460 380 L520 480 L500 500 L460 460 L420 420 L380 360 L340 420 L300 460 L280 500 Z" fill="#f7f2e4"/>
+  <path d="M340 540 L420 540 L400 580 L360 580 Z" fill="#f7f2e4" opacity="0.7"/>
+  <!-- Trinity Church on a hill -->
+  <g transform="translate(440,660)">
+    <!-- hill -->
+    <ellipse cx="40" cy="60" rx="120" ry="40" fill="#1c4a47" opacity="0.7"/>
+    <!-- church body -->
+    <rect x="20" y="-20" width="40" height="60" fill="#143734"/>
+    <rect x="0" y="0" width="20" height="40" fill="#143734"/>
+    <rect x="60" y="0" width="20" height="40" fill="#143734"/>
+    <!-- dome -->
+    <rect x="30" y="-40" width="20" height="22" fill="#143734"/>
+    <path d="M30 -40 Q40 -64 50 -40 Z" fill="#c9a86a"/>
+    <rect x="38" y="-72" width="4" height="10" fill="#c9a86a"/>
+    <polygon points="38,-72 40,-78 42,-72" fill="#c9a86a"/>
+    <!-- windows -->
+    <rect x="33" y="-10" width="6" height="14" fill="#c9a86a"/>
+    <rect x="42" y="-10" width="6" height="14" fill="#c9a86a"/>
+  </g>
+  <!-- foreground meadow -->
+  <path d="M0 760 C200 740 360 780 540 750 C660 730 720 760 800 750 L800 1000 L0 1000 Z" fill="#1c4a47"/>
+  <!-- small flowers / detail -->
+  <g fill="#c9a86a" opacity="0.7">
+    <circle cx="80" cy="860" r="3"/>
+    <circle cx="160" cy="900" r="3"/>
+    <circle cx="280" cy="870" r="3"/>
+    <circle cx="380" cy="920" r="3"/>
+    <circle cx="540" cy="880" r="3"/>
+    <circle cx="640" cy="920" r="3"/>
+    <circle cx="720" cy="860" r="3"/>
+  </g>
+  <!-- subtle clouds -->
+  <g fill="#f7f2e4" opacity="0.6">
+    <ellipse cx="120" cy="150" rx="60" ry="12"/>
+    <ellipse cx="300" cy="120" rx="80" ry="10"/>
+    <ellipse cx="540" cy="160" rx="70" ry="12"/>
+  </g>
+</svg>

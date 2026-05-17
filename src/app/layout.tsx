@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Cormorant_Garamond, Geist, Geist_Mono } from "next/font/google";
+import { Cairo, Cormorant_Garamond, Geist, Geist_Mono } from "next/font/google";
 
 import { Footer } from "@/components/layout/Footer";
 import { Navbar } from "@/components/layout/Navbar";
@@ -22,6 +22,12 @@ const cormorant = Cormorant_Garamond({
   weight: ["400", "500", "600", "700"],
 });
 
+const cairo = Cairo({
+  variable: "--font-cairo",
+  subsets: ["arabic", "latin"],
+  weight: ["400", "600", "700"],
+});
+
 export const metadata: Metadata = {
   title: {
     default: "Tips & Tricks | Luxury Travel Agency UAE",
@@ -39,7 +45,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} ${cormorant.variable} h-full scroll-pt-28 antialiased`}
+      className={`${geistSans.variable} ${geistMono.variable} ${cormorant.variable} ${cairo.variable} h-full scroll-pt-28 antialiased`}
     >
       <body className="flex min-h-full flex-col">
         <Navbar />

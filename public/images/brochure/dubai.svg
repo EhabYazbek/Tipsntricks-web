@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Dubai skyline">
+  <defs>
+    <linearGradient id="dxbSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f7e6c4"/>
+      <stop offset="0.5" stop-color="#f0ead9"/>
+      <stop offset="1" stop-color="#9bb5b0"/>
+    </linearGradient>
+    <linearGradient id="dxbBuilding" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9bb5b0"/>
+      <stop offset="1" stop-color="#143734"/>
+    </linearGradient>
+    <radialGradient id="dxbSun" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#f0ead9"/>
+      <stop offset="1" stop-color="#c9a86a"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#dxbSky)"/>
+  <circle cx="550" cy="280" r="100" fill="url(#dxbSun)" opacity="0.85"/>
+  <!-- distant haze city -->
+  <g fill="#1c4a47" opacity="0.18">
+    <rect x="0" y="620" width="120" height="180"/>
+    <rect x="120" y="640" width="60" height="160"/>
+    <rect x="180" y="600" width="80" height="200"/>
+    <rect x="640" y="610" width="60" height="190"/>
+    <rect x="700" y="640" width="100" height="160"/>
+  </g>
+  <!-- Burj Khalifa center -->
+  <g fill="url(#dxbBuilding)">
+    <polygon points="395,820 400,180 405,820"/>
+    <polygon points="380,820 392,260 408,260 420,820"/>
+    <polygon points="360,820 378,360 422,360 440,820"/>
+    <polygon points="335,820 358,470 442,470 465,820"/>
+    <polygon points="305,820 332,580 468,580 495,820"/>
+    <polygon points="275,820 302,680 498,680 525,820"/>
+  </g>
+  <!-- highlights on Burj -->
+  <g fill="#c9a86a" opacity="0.75">
+    <rect x="398" y="200" width="4" height="200"/>
+    <rect x="395" y="420" width="10" height="3"/>
+    <rect x="392" y="500" width="16" height="3"/>
+    <rect x="388" y="580" width="24" height="3"/>
+    <rect x="380" y="660" width="40" height="3"/>
+  </g>
+  <!-- Surrounding modern towers -->
+  <g fill="#1c4a47">
+    <polygon points="120,820 160,400 200,820"/>
+    <polygon points="200,820 230,520 260,520 290,820"/>
+    <polygon points="540,820 560,560 600,560 620,820"/>
+    <polygon points="620,820 650,460 680,460 700,820"/>
+  </g>
+  <g fill="#143734">
+    <rect x="50" y="600" width="80" height="220"/>
+    <rect x="680" y="640" width="80" height="180"/>
+  </g>
+  <!-- windows -->
+  <g fill="#c9a86a" opacity="0.55">
+    <g>
+      <rect x="60" y="630" width="6" height="8"/><rect x="74" y="630" width="6" height="8"/><rect x="88" y="630" width="6" height="8"/><rect x="102" y="630" width="6" height="8"/><rect x="116" y="630" width="6" height="8"/>
+      <rect x="60" y="660" width="6" height="8"/><rect x="74" y="660" width="6" height="8"/><rect x="88" y="660" width="6" height="8"/><rect x="102" y="660" width="6" height="8"/><rect x="116" y="660" width="6" height="8"/>
+      <rect x="60" y="690" width="6" height="8"/><rect x="74" y="690" width="6" height="8"/><rect x="88" y="690" width="6" height="8"/><rect x="102" y="690" width="6" height="8"/><rect x="116" y="690" width="6" height="8"/>
+      <rect x="60" y="720" width="6" height="8"/><rect x="74" y="720" width="6" height="8"/><rect x="88" y="720" width="6" height="8"/><rect x="102" y="720" width="6" height="8"/><rect x="116" y="720" width="6" height="8"/>
+      <rect x="60" y="750" width="6" height="8"/><rect x="74" y="750" width="6" height="8"/><rect x="88" y="750" width="6" height="8"/><rect x="102" y="750" width="6" height="8"/><rect x="116" y="750" width="6" height="8"/>
+      <rect x="60" y="780" width="6" height="8"/><rect x="74" y="780" width="6" height="8"/><rect x="88" y="780" width="6" height="8"/><rect x="102" y="780" width="6" height="8"/><rect x="116" y="780" width="6" height="8"/>
+    </g>
+  </g>
+  <!-- ground sand -->
+  <rect y="820" width="800" height="180" fill="#c9a86a" opacity="0.35"/>
+  <path d="M0 850 C200 830 360 870 540 845 C660 830 720 850 800 845 L800 1000 L0 1000 Z" fill="#c9a86a" opacity="0.55"/>
+  <!-- a palm -->
+  <g transform="translate(720,820)" fill="#143734">
+    <rect x="-3" y="-40" width="6" height="50"/>
+    <path d="M0 -40 C-30 -65 -55 -60 -70 -40 C-50 -48 -25 -45 0 -38 Z"/>
+    <path d="M0 -40 C30 -65 55 -60 70 -40 C50 -48 25 -45 0 -38 Z"/>
+    <path d="M0 -40 C-15 -75 0 -90 18 -80 C5 -65 -2 -55 0 -38 Z"/>
+  </g>
+</svg>

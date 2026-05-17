@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Moscow St Basil's">
+  <defs>
+    <linearGradient id="mskSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f0ead9"/>
+      <stop offset="1" stop-color="#9bb5b0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#mskSky)"/>
+  <!-- snow ground -->
+  <rect y="780" width="800" height="220" fill="#f7f2e4"/>
+  <path d="M0 800 C200 770 360 820 540 790 C660 770 720 800 800 790 L800 1000 L0 1000 Z" fill="#dfe8e3"/>
+  <!-- Kremlin wall in distance -->
+  <g fill="#1c4a47" opacity="0.35">
+    <rect x="0" y="700" width="800" height="80"/>
+    <g>
+      <rect x="40" y="680" width="20" height="100"/>
+      <rect x="140" y="680" width="20" height="100"/>
+      <rect x="640" y="680" width="20" height="100"/>
+      <rect x="740" y="680" width="20" height="100"/>
+    </g>
+  </g>
+  <!-- Central spire (Spasskaya) -->
+  <g fill="#143734">
+    <rect x="370" y="400" width="60" height="380"/>
+    <polygon points="365,400 400,300 435,400"/>
+    <rect x="394" y="260" width="12" height="50"/>
+    <polygon points="394,260 400,240 406,260"/>
+    <circle cx="400" cy="232" r="5" fill="#c9a86a"/>
+  </g>
+  <!-- St Basil's onion domes -->
+  <!-- Dome left tall -->
+  <g>
+    <rect x="190" y="600" width="50" height="180" fill="#1c4a47"/>
+    <path d="M190 600 Q215 480 240 600 Z" fill="#c9a86a"/>
+    <path d="M200 530 Q215 500 230 530 Z" fill="#1c4a47"/>
+    <rect x="212" y="490" width="6" height="10" fill="#c9a86a"/>
+  </g>
+  <!-- Dome center main -->
+  <g>
+    <rect x="280" y="580" width="70" height="200" fill="#143734"/>
+    <path d="M280 580 Q315 420 350 580 Z" fill="#9bb5b0"/>
+    <path d="M295 480 Q315 440 335 480 Z" fill="#1c4a47"/>
+    <rect x="312" y="430" width="6" height="14" fill="#c9a86a"/>
+    <!-- pattern lines -->
+    <g stroke="#1c4a47" stroke-width="2" fill="none">
+      <path d="M285 555 Q315 470 345 555"/>
+      <path d="M290 525 Q315 460 340 525"/>
+    </g>
+  </g>
+  <!-- Dome right swirly -->
+  <g>
+    <rect x="450" y="600" width="60" height="180" fill="#1c4a47"/>
+    <path d="M450 600 Q480 470 510 600 Z" fill="#c9a86a"/>
+    <g stroke="#143734" stroke-width="3" fill="none">
+      <path d="M455 580 Q480 540 505 580"/>
+      <path d="M460 555 Q480 520 500 555"/>
+      <path d="M465 530 Q480 505 495 530"/>
+    </g>
+    <rect x="477" y="450" width="6" height="14" fill="#c9a86a"/>
+  </g>
+  <!-- Dome far right -->
+  <g>
+    <rect x="540" y="610" width="50" height="170" fill="#143734"/>
+    <path d="M540 610 Q565 510 590 610 Z" fill="#9bb5b0"/>
+    <rect x="562" y="490" width="6" height="14" fill="#c9a86a"/>
+  </g>
+  <!-- small dome between -->
+  <g>
+    <rect x="370" y="640" width="40" height="140" fill="#143734"/>
+    <path d="M370 640 Q390 560 410 640 Z" fill="#c9a86a"/>
+  </g>
+  <!-- snowflakes -->
+  <g fill="#f7f2e4" opacity="0.8">
+    <circle cx="120" cy="200" r="3"/>
+    <circle cx="220" cy="120" r="2"/>
+    <circle cx="340" cy="180" r="3"/>
+    <circle cx="500" cy="100" r="2"/>
+    <circle cx="600" cy="200" r="3"/>
+    <circle cx="700" cy="140" r="2"/>
+    <circle cx="60" cy="320" r="3"/>
+    <circle cx="180" cy="380" r="2"/>
+    <circle cx="700" cy="380" r="3"/>
+    <circle cx="640" cy="500" r="2"/>
+  </g>
+</svg>
