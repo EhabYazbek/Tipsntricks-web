@@ -11,6 +11,7 @@ export const navigation = [
   { href: "/cruise", label: "Cruise" },
   { href: "/transportation", label: "Transport" },
   { href: "/flights", label: "Flights" },
+  { href: "/brochure", label: "Brochure" },
   { href: "/contact", label: "Contact" },
 ];
 
